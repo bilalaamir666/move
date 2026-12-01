@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Tara — Login</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRhcmEiPjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InRhcmEtYiIgeDE9IjAuMSIgeTE9IjAuOTUiIHgyPSIwLjkiIHkyPSIwLjA1Ij4KICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRjlBNUEiLz48c3RvcCBvZmZzZXQ9IjAuNDUiIHN0b3AtY29sb3I9IiNGMDQyOEYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4QjNERjUiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJ0YXJhLXMiIGN4PSIwLjM2IiBjeT0iMC4zIiByPSIwLjgiPgogIDxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iIzNCMEE2QiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM0IwQTZCIiBzdG9wLW9wYWNpdHk9IjAuNTUiLz4KPC9yYWRpYWxHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJ0YXJhLWgiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkZGRkYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CjxyYWRpYWxHcmFkaWVudCBpZD0idGFyYS1yIiBjeD0iMC42MiIgY3k9IjAuOTQiIHI9IjAuNSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZEMEE4IiBzdG9wLW9wYWNpdHk9IjAuNTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkQwQTgiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0idGFyYS1jIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0Ii8+PC9jbGlwUGF0aD4KPGZpbHRlciBpZD0idGFyYS1mIiB4PSItNTAlIiB5PSItNTAlIiB3aWR0aD0iMjAwJSIgaGVpZ2h0PSIyMDAlIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxNCIvPjwvZmlsdGVyPgo8L2RlZnM+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwMCkgc2NhbGUoMS4zKSB0cmFuc2xhdGUoLTEwMCAtMTAwKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwMCkgc2NhbGUoMS4wMDAwKSB0cmFuc2xhdGUoLTEwMCAtMTAwKSI+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI3NCIgZmlsbD0idXJsKCN0YXJhLWIpIi8+PGcgY2xpcC1wYXRoPSJ1cmwoI3RhcmEtYykiPjxnIGZpbHRlcj0idXJsKCN0YXJhLWYpIj48Y2lyY2xlIGN4PSI2OCIgY3k9IjEzMiIgcj0iNDYiIGZpbGw9IiNGRkEzNUMiIG9wYWNpdHk9IjEuMCIvPjxjaXJjbGUgY3g9IjEyNS41NyIgY3k9IjgzLjY4IiByPSI1MCIgZmlsbD0iIzdDM0FFRCIgb3BhY2l0eT0iMS4wIi8+PGNpcmNsZSBjeD0iMTIyLjg5IiBjeT0iMTMwLjgyIiByPSI0MCIgZmlsbD0iI0ZGNEZBMyIgb3BhY2l0eT0iMS4wIi8+PGNpcmNsZSBjeD0iMTAzLjQ5IiBjeT0iOTQuMDciIHI9IjMwIiBmaWxsPSIjRkZEMUU4IiBvcGFjaXR5PSIwLjg1Ii8+PC9nPjwvZz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0IiBmaWxsPSJ1cmwoI3RhcmEtcykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0IiBmaWxsPSJ1cmwoI3RhcmEtcikiLz48ZyBmaWxsPSIjRkZGRkZGIj48cGF0aCBkPSJNMTAwIDcyQzEwMi4yNCA5MC4yIDEwOS44IDk3Ljc2IDEyOCAxMDBDMTA5LjggMTAyLjI0IDEwMi4yNCAxMDkuOCAxMDAgMTI4Qzk3Ljc2IDEwOS44IDkwLjIgMTAyLjI0IDcyIDEwMEM5MC4yIDk3Ljc2IDk3Ljc2IDkwLjIgMTAwIDcyWiIvPjwvZz48ZWxsaXBzZSBjeD0iNzQuODQiIGN5PSI2NS45NiIgcng9IjMxLjA4IiByeT0iMTkuOTgiIHRyYW5zZm9ybT0icm90YXRlKC0yOCA3NC44NCA2NS45NikiIGZpbGw9InVybCgjdGFyYS1oKSIvPjwvZz48L2c+PC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
+<style id="tara-tokens">
+:root{
+  --bg:#f7f8fd; --surface:#ffffff; --raised:#f1f3fa; --raised-2:#e4e8f3;
+  --line:rgba(11,29,58,.08); --line-strong:rgba(11,29,58,.16);
+  --ink:#0b1d3a; --ink-2:#44546f; --ink-3:#64728b;
+  --accent:#0076e6; --accent-hover:#0068cc; --accent-ink:#0068cc; --accent-soft:#e5f1ff; --accent-disabled:#9fcbf7;
+  --orb-orange:#ff9a5a; --orb-pink:#f0428f; --orb-violet:#8b3df5;
+  --yellow:#f7c51a; --warn:#f2b00c; --warn-soft:#fff6dc;
+  --positive:#1f9d55; --positive-soft:#e3f5ea;
+  --font-sans:"DM Sans","Segoe UI",system-ui,sans-serif;
+}
+</style>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:var(--font-sans);color:var(--ink);font-size:15px;line-height:22px;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+:root{--ease:cubic-bezier(.22,1,.36,1);--fast:160ms}
+.dot{display:inline-block;width:.19em;height:.19em;background:var(--yellow);border-radius:2px;margin-left:.05em}
+
+/* ---------- preview page (desktop) ---------- */
+body.gallery>.app{display:none}
+body.gallery{background:#eceff7;min-height:100%;display:flex;align-items:center;justify-content:center;gap:56px;padding:40px;flex-wrap:wrap}
+.g-side{max-width:320px}
+.g-side h1{font-size:28px;line-height:1.15;font-weight:750;letter-spacing:-.03em}
+.g-side p{margin-top:10px;color:var(--ink-2);font-size:15px;line-height:23px}
+.g-side ul{margin-top:14px;padding-left:18px;color:var(--ink-2);font-size:14px;line-height:22px}
+.phone{width:356px;height:798px;border-radius:52px;padding:10px;background:#0b1d3a;box-shadow:0 30px 70px rgba(11,29,58,.22),inset 0 0 0 2px #22365a}
+.phone .screen{width:100%;height:100%;border-radius:42px;overflow:hidden;background:#fff}
+.phone iframe{border:0;width:412px;height:924px;transform:scale(.8155);transform-origin:0 0;display:block}
+
+/* ---------- app ---------- */
+body.app-mode{background:var(--surface);overflow:hidden}
+.app{position:relative;height:100%;display:flex;flex-direction:column;overflow:hidden;background:var(--surface);--sb:env(safe-area-inset-top,0px);--sbot:env(safe-area-inset-bottom,0px);transition:transform 380ms var(--ease)}
+
+/* hero: one route, four stops, Tara travels it; the hero takes on each service's colour */
+.hero{position:relative;flex:none;height:var(--heroH,240px);padding-top:var(--sb);display:flex;flex-direction:column;background-color:var(--bg);transition:background-color 1100ms var(--ease)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 60% at 50% 0%,rgba(255,255,255,.75) 0,transparent 70%)}
+.topbar{position:relative;flex:none;height:58px;display:flex;align-items:center;justify-content:center}
+.brand{display:flex;align-items:center;gap:9px}
+.brand .lo{width:28px}
+.brand b{font-size:18px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.route{position:relative;flex:1;min-height:0;margin:0 0 30px}
+.map{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.trail{fill:none;stroke:rgba(11,29,58,.22);stroke-width:1.5;stroke-dasharray:2 7;stroke-linecap:round}
+.lit{fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;opacity:.9}
+.stop{position:absolute;left:0;top:0;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink-3);box-shadow:0 0 0 1px rgba(11,29,58,.12),0 6px 16px rgba(11,29,58,.06);transition:background-color 500ms var(--ease),color 500ms var(--ease),box-shadow 500ms var(--ease)}
+.stop svg.i{width:15px;height:15px;transition:scale 500ms var(--ease)}
+.stop.done{color:var(--accent);box-shadow:0 0 0 1.5px var(--accent)}
+.stop.on{background:var(--accent);color:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.7),0 10px 22px rgba(0,118,230,.28)}
+.stop .nm{position:absolute;top:calc(100% + 7px);left:50%;translate:-50% 0;font-size:11px;font-weight:600;color:var(--ink-3);white-space:nowrap;transition:color 400ms var(--ease)}
+.stop.on .nm{color:var(--ink)}
+.stop.up .nm{top:auto;bottom:calc(100% + 7px)}
+.guide{position:absolute;left:0;top:0;width:30px;margin:-15px 0 0 -15px;z-index:3;filter:drop-shadow(0 8px 16px rgba(139,61,245,.35));pointer-events:none;transition:opacity 500ms var(--ease)}
+
+/* ---------- sheet with the form ---------- */
+.sheet{position:relative;z-index:4;flex:none;margin-top:-28px;background:var(--surface);border-radius:28px 28px 0 0;box-shadow:0 -1px 0 var(--line),0 -16px 40px rgba(11,29,58,.05);padding:22px 20px 0}
+.sheet h1{font-size:25px;line-height:1.15;font-weight:750;letter-spacing:-.035em}
+.sheet h1 em{font-style:normal;color:var(--accent)}
+.sheet h1 #via{display:inline-block;transition:opacity 260ms var(--ease),filter 260ms var(--ease),transform 260ms var(--ease)}
+.sheet h1 #via.out{opacity:0;filter:blur(4px);transform:translateY(-3px)}
+.panes{display:grid}
+.pane{grid-area:1/1;align-self:start;transition:opacity 320ms var(--ease),transform 320ms var(--ease),visibility 0s linear 0s}
+.pane:not(.on){opacity:0;transform:translateY(6px);visibility:hidden;pointer-events:none;transition:opacity 220ms var(--ease),transform 220ms var(--ease),visibility 0s linear 220ms}
+.pane>.field:first-child,.pane>.row{margin-top:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row .field{margin-top:0}
+.pane .row+.field{margin-top:10px}
+.field{margin-top:8px;display:flex;height:52px;border:1px solid var(--line-strong);border-radius:14px;position:relative;transition:border-color var(--fast) var(--ease),box-shadow var(--fast) var(--ease)}
+.field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.field.err{border-color:#dc2626;box-shadow:0 0 0 3px #fde8e8}
+.cc{display:flex;align-items:center;gap:8px;padding:0 10px 0 14px;border-right:1px solid var(--line);font-size:15px;font-weight:500;border-radius:14px 0 0 14px}
+.cc svg.i{width:16px;height:16px;color:var(--ink-3);transition:transform var(--fast) var(--ease)}
+.cc[aria-expanded="true"] svg.i{transform:rotate(180deg)}
+.flag{width:22px;height:16px;border-radius:3px;overflow:hidden;flex:none;box-shadow:inset 0 0 0 1px rgba(11,29,58,.08);display:block}
+.flag svg{display:block;width:100%;height:100%}
+.field input{flex:1;min-width:0;width:0;border:0;outline:0;background:none;padding:0 14px;font-size:16px;font-weight:500;letter-spacing:.02em}
+.field input::placeholder{color:#9aa6bb;font-weight:400}
+.menu{position:absolute;top:calc(100% + 6px);left:0;width:250px;background:var(--surface);border-radius:14px;box-shadow:0 16px 40px rgba(11,29,58,.16),0 0 0 1px var(--line);padding:4px;z-index:6;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity 180ms var(--ease),transform 180ms var(--ease)}
+.menu.open{opacity:1;transform:none;pointer-events:auto}
+.menu button{width:100%;display:flex;align-items:center;gap:10px;height:40px;padding:0 10px;border-radius:10px;font-size:14px;text-align:left}
+.menu button[aria-selected="true"]{background:var(--raised)}
+.menu .code{margin-left:auto;font-size:13px;color:var(--ink-3)}
+.hint{height:0;overflow:hidden;font-size:12px;line-height:16px;color:#dc2626;transition:height 200ms var(--ease)}
+.hint.show{height:20px;padding-top:4px}
+.btn{margin-top:12px;height:52px;width:100%;border-radius:14px;background:var(--accent);color:#fff;font-weight:600;font-size:16px;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 10px 24px rgba(0,118,230,.25);transition:background-color var(--fast) var(--ease),transform 120ms var(--ease),box-shadow var(--fast) var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn .arr{width:28px;height:28px;border-radius:9px;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.btn .arr svg.i{width:15px;height:15px}
+.btn[aria-disabled="true"]{background:var(--accent-disabled);box-shadow:none}
+.spinner{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.or{margin:12px 0;display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;color:var(--ink-3)}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.alt{height:48px;width:100%;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line-strong);display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;transition:background-color var(--fast) var(--ease)}
+.alt:active{background:var(--raised)}
+.alt svg.i{width:17px;height:17px;color:var(--accent)}
+.legal{margin-top:12px;font-size:12px;line-height:17px;color:var(--ink-3);text-align:center}
+.legal a{color:var(--accent-ink);font-weight:600;text-decoration:none}
+
+/* the space the keyboard lands in, left free on purpose */
+.reserve{flex:1;min-height:0;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:calc(14px + var(--sbot))}
+.mgd{font-size:12px;color:var(--ink-3)}
+.mgd b{color:var(--accent);font-weight:700}
+
+/* simulated keyboard (preview only) */
+.kb{position:absolute;left:0;right:0;bottom:0;z-index:30;height:var(--kbH,300px);background:#e9ecf1;transform:translateY(100%);transition:transform 380ms var(--ease);display:none;flex-direction:column}
+.app.sim .kb{display:flex}
+.app.kbd .kb{transform:none}
+.kb .acc{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:13px;color:var(--ink-3)}
+.kb .acc button{font-size:15px;font-weight:600;color:var(--accent)}
+.kb .keys{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:0 8px}
+.kb .keys button{height:50px;border-radius:10px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.15);font-size:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.kb .keys button small{font-size:9px;letter-spacing:.14em;color:var(--ink-3);margin-top:2px}
+.kb .keys button:active,.kb .keys button.press{background:#cfd4dc}
+.kb .keys .flat{background:none;box-shadow:none}
+.kb .pad{height:20px}
+.kb .alpha{display:none;flex:1;flex-direction:column;gap:9px;padding:2px 4px 0}
+.kb.abc .keys{display:none}.kb.abc .alpha{display:flex}
+.kb .alpha div{display:flex;gap:5px;justify-content:center}
+.kb .alpha button{flex:1;max-width:38px;height:44px;border-radius:7px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.15);font-size:19px;display:grid;place-items:center}
+.kb .alpha button.w{max-width:none;flex:5;font-size:14px;color:var(--ink-3)}
+.kb .alpha button.m{max-width:52px;flex:1.4;background:#d3d8e0}
+.kb .alpha button svg.i{width:20px;height:20px}
+.kb .alpha button.press{background:#cfd4dc}
+
+/* living orb (from the Tara kit) */
+.lo{position:relative;aspect-ratio:1;border-radius:50%;display:block}
+.lo svg{width:100%;height:100%;display:block;overflow:visible}
+.lo .blob,.lo .star{transform-box:fill-box;transform-origin:center}
+.lo .swirl{transform-origin:100px 100px;animation:turn 16s linear infinite}
+.lo .b1{animation:d1 5s ease-in-out infinite alternate}.lo .b2{animation:d2 6.5s ease-in-out infinite alternate}
+.lo .b3{animation:d3 4.5s ease-in-out infinite alternate}.lo .b4{animation:d4 5.5s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(30px,-26px)}}@keyframes d2{to{transform:translate(-34px,30px)}}
+@keyframes d3{to{transform:translate(-28px,-30px)}}@keyframes d4{to{transform:translate(36px,34px)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+/* voice states: listening breathes, speaking hands the sparkle over to voice bars (no rings) */
+@keyframes breathe{from{transform:scale(.96)}to{transform:scale(1.04)}}
+@keyframes eq{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.lo .core{transform-origin:100px 100px;transition:transform 700ms var(--ease)}
+.lo[data-v="listening"] .core{animation:breathe 1.2s ease-in-out infinite alternate}
+.lo .stars{transform-origin:100px 100px;transition:opacity 500ms var(--ease),transform 700ms var(--ease)}
+.lo .bars{opacity:0;transform-origin:100px 100px;transform:scale(.4) scaleY(.2);transition:opacity 450ms var(--ease),transform 600ms var(--ease)}
+.lo .bar{transform-box:fill-box;transform-origin:center;animation:eq .5s ease-in-out infinite alternate;animation-play-state:paused}
+.lo .bar:nth-child(2){animation-delay:.15s}.lo .bar:nth-child(3){animation-delay:.3s}.lo .bar:nth-child(4){animation-delay:.1s}.lo .bar:nth-child(5){animation-delay:.25s}
+.lo[data-v="speaking"] .stars{opacity:0;transform:scale(.3) rotate(60deg)}
+.lo[data-v="speaking"] .bars{opacity:1;transform:none}
+.lo[data-v="speaking"] .bar{animation-play-state:running}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important}
+}
+</style>
+</head>
+<body>
+<script>
+const ORB_URI = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRhcmEiPjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InRhcmEtYiIgeDE9IjAuMSIgeTE9IjAuOTUiIHgyPSIwLjkiIHkyPSIwLjA1Ij4KICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRjlBNUEiLz48c3RvcCBvZmZzZXQ9IjAuNDUiIHN0b3AtY29sb3I9IiNGMDQyOEYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4QjNERjUiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJ0YXJhLXMiIGN4PSIwLjM2IiBjeT0iMC4zIiByPSIwLjgiPgogIDxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iIzNCMEE2QiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM0IwQTZCIiBzdG9wLW9wYWNpdHk9IjAuNTUiLz4KPC9yYWRpYWxHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJ0YXJhLWgiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkZGRkYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CjxyYWRpYWxHcmFkaWVudCBpZD0idGFyYS1yIiBjeD0iMC42MiIgY3k9IjAuOTQiIHI9IjAuNSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZEMEE4IiBzdG9wLW9wYWNpdHk9IjAuNTUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkQwQTgiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0idGFyYS1jIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0Ii8+PC9jbGlwUGF0aD4KPGZpbHRlciBpZD0idGFyYS1mIiB4PSItNTAlIiB5PSItNTAlIiB3aWR0aD0iMjAwJSIgaGVpZ2h0PSIyMDAlIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxNCIvPjwvZmlsdGVyPgo8L2RlZnM+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwMCkgc2NhbGUoMS4zKSB0cmFuc2xhdGUoLTEwMCAtMTAwKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwMCkgc2NhbGUoMS4wMDAwKSB0cmFuc2xhdGUoLTEwMCAtMTAwKSI+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI3NCIgZmlsbD0idXJsKCN0YXJhLWIpIi8+PGcgY2xpcC1wYXRoPSJ1cmwoI3RhcmEtYykiPjxnIGZpbHRlcj0idXJsKCN0YXJhLWYpIj48Y2lyY2xlIGN4PSI2OCIgY3k9IjEzMiIgcj0iNDYiIGZpbGw9IiNGRkEzNUMiIG9wYWNpdHk9IjEuMCIvPjxjaXJjbGUgY3g9IjEyNS41NyIgY3k9IjgzLjY4IiByPSI1MCIgZmlsbD0iIzdDM0FFRCIgb3BhY2l0eT0iMS4wIi8+PGNpcmNsZSBjeD0iMTIyLjg5IiBjeT0iMTMwLjgyIiByPSI0MCIgZmlsbD0iI0ZGNEZBMyIgb3BhY2l0eT0iMS4wIi8+PGNpcmNsZSBjeD0iMTAzLjQ5IiBjeT0iOTQuMDciIHI9IjMwIiBmaWxsPSIjRkZEMUU4IiBvcGFjaXR5PSIwLjg1Ii8+PC9nPjwvZz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0IiBmaWxsPSJ1cmwoI3RhcmEtcykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0IiBmaWxsPSJ1cmwoI3RhcmEtcikiLz48ZyBmaWxsPSIjRkZGRkZGIj48cGF0aCBkPSJNMTAwIDcyQzEwMi4yNCA5MC4yIDEwOS44IDk3Ljc2IDEyOCAxMDBDMTA5LjggMTAyLjI0IDEwMi4yNCAxMDkuOCAxMDAgMTI4Qzk3Ljc2IDEwOS44IDkwLjIgMTAyLjI0IDcyIDEwMEM5MC4yIDk3Ljc2IDk3Ljc2IDkwLjIgMTAwIDcyWiIvPjwvZz48ZWxsaXBzZSBjeD0iNzQuODQiIGN5PSI2NS45NiIgcng9IjMxLjA4IiByeT0iMTkuOTgiIHRyYW5zZm9ybT0icm90YXRlKC0yOCA3NC44NCA2NS45NikiIGZpbGw9InVybCgjdGFyYS1oKSIvPjwvZz48L2c+PC9zdmc+Cg==';
+const params = new URLSearchParams(location.search);
+const EMBED = params.has('embed');
+if (!EMBED && innerWidth > 600) {
+  document.body.className = 'gallery';
+  document.body.innerHTML = `<div class="phone"><div class="screen"><iframe title="Tara login" src="${location.pathname}?embed=1"></iframe></div></div>
+    <div class="g-side"><h1>Login<span class="dot"></span></h1>
+    <p>Pixel 9 size (412 × 924). Tara travels a single route through her four services and the top takes on each service's colour. The bottom is left free for the keyboard.</p>
+    <ul><li>Watch Tara come in from the left and travel through Schools, Universities, Scholarships and Visa Services; the Ask TARA orb listens while she moves and speaks at each stop</li><li>Tap the phone field: the keyboard slides into the free space and the form does not move</li><li>Tap Sign up with email: name and email swap in without the form moving</li></ul></div>`;
+} else document.body.className = 'app-mode';
+</script>
+<div class="app" id="app">
+  <header class="hero" id="hero">
+    <div class="topbar"><div class="brand"><span class="lo" id="brandOrb"></span><b>Ask TARA</b></div></div>
+    <div class="route" id="route">
+      <svg class="map" aria-hidden="true"><path id="trail" class="trail"/><path id="lit" class="lit"/></svg>
+      <div class="stops" id="stops"></div>
+      <span class="guide lo" id="guide"></span>
+    </div>
+  </header>
+
+  <form class="sheet" id="form" novalidate>
+    <h1>Get started with your <em id="via">phone</em><span class="dot"></span></h1>
+    <div class="panes">
+      <div class="pane on" id="pPhone">
+        <div class="field" id="field">
+          <button class="cc" id="cc" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Country code"><span class="flag" id="flag"></span><span id="dial">+971</span><svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          <input id="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="50 000 0000" aria-label="Phone number">
+          <div class="menu" id="menu" role="listbox"></div>
+        </div>
+        <div class="hint" id="hint"></div>
+        <button class="btn" id="send" type="submit" aria-disabled="true"><span>Send code</span><span class="arr"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></button>
+        <div class="or">OR</div>
+        <button class="alt" type="button" data-to="email"><svg class="i" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Sign up with email</button>
+        <p class="legal">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a></p>
+      </div>
+      <div class="pane" id="pEmail" inert>
+        <div class="row">
+          <div class="field"><input id="fn" type="text" autocomplete="given-name" autocapitalize="words" placeholder="First name" aria-label="First name"></div>
+          <div class="field"><input id="ln" type="text" autocomplete="family-name" autocapitalize="words" placeholder="Last name" aria-label="Last name"></div>
+        </div>
+        <div class="field" id="emField"><input id="em" type="email" inputmode="email" autocomplete="email" autocapitalize="off" placeholder="you@example.com" aria-label="Email"></div>
+        <div class="hint" id="hint2"></div>
+        <button class="btn" id="send2" type="submit" aria-disabled="true"><span>Continue</span><span class="arr"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></button>
+        <div class="or">OR</div>
+        <button class="alt" type="button" data-to="phone"><svg class="i" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg>Continue with phone</button>
+        <p class="legal">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </form>
+
+  <div class="reserve" id="reserve"><span class="mgd">Powered by <b>MGD Tech</b></span></div>
+
+  <div class="kb" id="kb" aria-hidden="true">
+    <div class="acc"><span id="kbFor">Phone number</span><button type="button" id="kbDone">Done</button></div>
+    <div class="keys" id="keys"></div>
+    <div class="alpha" id="alpha"></div>
+    <div class="pad"></div>
+  </div>
+</div>
+
+<script>
+(() => {
+if (document.body.className !== 'app-mode') return;
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const app = $('#app'), reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (EMBED) app.classList.add('sim');
+
+/* ---------- living orb ---------- */
+let n = 0;
+function orb(el) {
+  const p = 'o' + (++n);
+  el.innerHTML = `<svg viewBox="0 0 200 200" aria-hidden="true"><defs>
+  <linearGradient id="${p}b" x1="0.1" y1="0.95" x2="0.9" y2="0.05"><stop offset="0" stop-color="#FF9A5A"/><stop offset="0.45" stop-color="#F0428F"/><stop offset="1" stop-color="#8B3DF5"/></linearGradient>
+  <radialGradient id="${p}s" cx="0.36" cy="0.3" r="0.8"><stop offset="0.45" stop-color="#3B0A6B" stop-opacity="0"/><stop offset="1" stop-color="#3B0A6B" stop-opacity="0.55"/></radialGradient>
+  <radialGradient id="${p}h"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <clipPath id="${p}c"><circle cx="100" cy="100" r="74"/></clipPath>
+  <filter id="${p}f" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter></defs>
+  <g class="core"><circle cx="100" cy="100" r="74" fill="url(#${p}b)"/>
+  <g clip-path="url(#${p}c)"><g class="swirl" filter="url(#${p}f)">
+  <circle class="blob b1" cx="68" cy="132" r="46" fill="#FFA35C"/><circle class="blob b2" cx="132" cy="78" r="50" fill="#7C3AED"/>
+  <circle class="blob b3" cx="124" cy="132" r="40" fill="#FF4FA3"/><circle class="blob b4" cx="78" cy="70" r="30" fill="#FFD1E8" opacity="0.85"/></g></g>
+  <circle cx="100" cy="100" r="74" fill="url(#${p}s)"/>
+  <g class="stars" fill="#fff"><path class="star" d="M100 72C102.24 90.2 109.8 97.76 128 100C109.8 102.24 102.24 109.8 100 128C97.76 109.8 90.2 102.24 72 100C90.2 97.76 97.76 90.2 100 72Z"/></g>
+  <g class="bars" fill="#fff"><rect class="bar" x="65.5" y="89" width="9" height="22" rx="4.5"/><rect class="bar" x="80.5" y="80" width="9" height="40" rx="4.5"/><rect class="bar" x="95.5" y="72" width="9" height="56" rx="4.5"/><rect class="bar" x="110.5" y="80" width="9" height="40" rx="4.5"/><rect class="bar" x="125.5" y="89" width="9" height="22" rx="4.5"/></g>
+  <ellipse cx="74.84" cy="65.96" rx="31.08" ry="19.98" transform="rotate(-28 74.84 65.96)" fill="url(#${p}h)"/></g></svg>`;
+  el.dataset.v = 'listening';
+}
+orb($('#brandOrb')); orb($('#guide')); $('#guide').dataset.v = 'idle';
+const voice = v => { $('#brandOrb').dataset.v = v; };
+
+/* ---------- sizing: the keyboard space is reserved below the form ---------- */
+const KB = 300;                                  /* typical phone keyboard incl. suggestion bar */
+function fit() {
+  const H = app.clientHeight, form = $('#form').offsetHeight;   /* the taller (email) pane sets this, so it never changes */
+  const heroH = Math.max(196, Math.min(250, H - form - KB + 28));
+  app.style.setProperty('--heroH', heroH + 'px');
+  app.style.setProperty('--kbH', Math.max(240, H - heroH - form + 28) + 'px');
+  placeStops();
+}
+
+/* ---------- the route: four stops, Tara travels between them ---------- */
+const STOPS = [
+  { name: 'Schools', x: .13, low: 1, tint: '#ffeadb', icon: '<path d="M14 22v-4a2 2 0 1 0-4 0v4"/><path d="m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10"/><path d="M18 5v17"/><path d="m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6"/><path d="M6 5v17"/><circle cx="12" cy="9" r="2"/>' },
+  { name: 'Universities', x: .38, low: 0, tint: '#dfeaff', icon: '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>' },
+  { name: 'Scholarships', x: .63, low: 1, tint: '#ece2ff', icon: '<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>' },
+  { name: 'Visa Services', x: .87, low: 0, tint: '#dcf3e8', icon: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>' },
+];
+const route = $('#route'), map = $('.map', route), trail = $('#trail'), lit = $('#lit'), guide = $('#guide'), hero = $('#hero');
+let L = 1;
+$('#stops').innerHTML = STOPS.map(st => `<span class="stop"><svg class="i" viewBox="0 0 24 24">${st.icon}</svg><span class="nm">${st.name}</span></span>`).join('');
+const stopEls = $$('.stop', route);
+/* the road is drawn in screen pixels: it enters past the left edge, dips and climbs through the four
+   stops (low, high, low, high) and leaves past the right edge. Labels sit on the open side: under the
+   dips, over the crests, so the road never runs through a name. */
+function buildRoad() {
+  const W = route.clientWidth, H = route.clientHeight;
+  const lo = Math.min(H * .70, H - 40), hi = Math.max(H * .32, 40);   /* leave room for the names above and below */
+  const P = [[-40, H * .58], ...STOPS.map(st => [W * st.x, st.low ? lo : hi]), [W + 40, H * .26]];
+  let d = `M${P[0][0]} ${P[0][1]}`;
+  for (let i = 0; i < P.length - 1; i++) {        /* smooth curve through every point, flat at each stop */
+    const [x0, y0] = P[i], [x1, y1] = P[i + 1], dx = (x1 - x0) * .45;
+    d += ` C${x0 + dx} ${y0}, ${x1 - dx} ${y1}, ${x1} ${y1}`;
+  }
+  map.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  trail.setAttribute('d', d); lit.setAttribute('d', d);
+  L = trail.getTotalLength();
+  lit.style.strokeDasharray = `${L} ${L}`;
+  /* find where along the road each stop sits */
+  STOPS.forEach((st, i) => {
+    let a = 0, b = L; const tx = W * st.x;
+    for (let k = 0; k < 30; k++) { const m = (a + b) / 2; if (trail.getPointAtLength(m).x < tx) a = m; else b = m; }
+    st.t = a / L;
+    stopEls[i].style.transform = `translate(${tx}px, ${st.low ? lo : hi}px)`;
+    stopEls[i].classList.toggle('up', !st.low);
+  });
+}
+const toBox = pt => [pt.x, pt.y];
+function placeStops() { buildRoad(); setGuide(pos); }
+let pos = 0;   /* 0..1 along the road; 0 and 1 are just off screen */                                       /* 0..1 along the route */
+function setGuide(t) {
+  pos = t; const [x, y] = toBox(trail.getPointAtLength(t * L));
+  guide.style.transform = `translate(${x}px, ${y}px)`;
+  lit.style.strokeDashoffset = L * (1 - t);
+}
+let anim = 0, timers = [], paused = false, at = -1;
+const later = (fn, ms) => timers.push(setTimeout(fn, reduced ? 0 : ms));
+function travel(from, to, ms, done) {
+  cancelAnimationFrame(anim);
+  const t0 = performance.now();
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const step = t => { const k = reduced ? 1 : Math.min(1, (t - t0) / ms); setGuide(from + (to - from) * ease(k)); if (k < 1) anim = requestAnimationFrame(step); else done && done(); };
+  anim = requestAnimationFrame(step);
+}
+function arrive(i) {
+  at = i;
+  stopEls.forEach((el, k) => { el.classList.toggle('on', k === i); el.classList.toggle('done', k < i); });
+  hero.style.backgroundColor = STOPS[i].tint;
+  voice('speaking');
+  if (!paused) later(() => go(i + 1), 2600);
+}
+function go(i) {
+  voice('listening');
+  if (i >= STOPS.length) {
+    /* end of the road: Tara carries on off the right edge, then everything settles back
+       together (trail, stops and colour) before she comes in again from the left */
+    travel(pos, 1, 1300, () => {
+      at = -1;
+      lit.style.transition = 'opacity 900ms var(--ease)'; lit.style.opacity = 0;
+      stopEls.forEach(el => el.classList.remove('on', 'done'));
+      hero.style.backgroundColor = '';
+      later(() => {
+        lit.style.transition = 'none'; setGuide(0);
+        requestAnimationFrame(() => { lit.style.opacity = ''; lit.style.transition = ''; later(() => go(0), 500); });
+      }, 1100);
+    });
+    return;
+  }
+  travel(pos, STOPS[i].t, i === 0 ? 1500 : 1700, () => arrive(i));
+}
+fit(); addEventListener('resize', fit);
+setGuide(0); later(() => go(0), 500);
+
+/* ---------- phone form ---------- */
+const FLAGS = {
+  ae: '<rect width="22" height="16" fill="#fff"/><rect width="22" height="5.33" fill="#00732f"/><rect y="10.67" width="22" height="5.33" fill="#000"/><rect width="6" height="16" fill="#ff0000"/>',
+  sa: '<rect width="22" height="16" fill="#006c35"/><rect x="6" y="10" width="10" height="1.2" rx=".6" fill="#fff"/><rect x="6" y="5" width="10" height="1.6" rx=".8" fill="#fff" opacity=".85"/>',
+  pk: '<rect width="22" height="16" fill="#01411c"/><rect width="5.5" height="16" fill="#fff"/><circle cx="14" cy="8" r="4" fill="#fff"/><circle cx="15.2" cy="7.2" r="3.4" fill="#01411c"/>',
+  in: '<rect width="22" height="16" fill="#fff"/><rect width="22" height="5.33" fill="#ff9933"/><rect y="10.67" width="22" height="5.33" fill="#138808"/><circle cx="11" cy="8" r="1.8" fill="none" stroke="#000080" stroke-width=".7"/>',
+};
+const C = [
+  { id: 'ae', name: 'United Arab Emirates', dial: '+971', len: 9, g: [2, 3, 4], ph: '50 000 0000' },
+  { id: 'sa', name: 'Saudi Arabia', dial: '+966', len: 9, g: [2, 3, 4], ph: '50 000 0000' },
+  { id: 'pk', name: 'Pakistan', dial: '+92', len: 10, g: [3, 7], ph: '300 0000000' },
+  { id: 'in', name: 'India', dial: '+91', len: 10, g: [5, 5], ph: '98765 43210' },
+];
+let c = C[0];
+const phone = $('#phone'), field = $('#field'), hint = $('#hint'), btn = $('#send'), menu = $('#menu'), cc = $('#cc');
+const flag = id => `<span class="flag"><svg viewBox="0 0 22 16">${FLAGS[id]}</svg></span>`;
+const digits = () => phone.value.replace(/\D/g, '').slice(0, c.len);
+const fmt = d => { const o = []; let i = 0; for (const g of c.g) { if (i >= d.length) break; o.push(d.slice(i, i + g)); i += g; } return o.join(' '); };
+function validate() { const ok = digits().length === c.len; btn.setAttribute('aria-disabled', !ok); field.classList.remove('err'); hint.classList.remove('show'); return ok; }
+function setC(x) { c = x; $('#flag').outerHTML = `<span class="flag" id="flag"><svg viewBox="0 0 22 16">${FLAGS[x.id]}</svg></span>`; $('#dial').textContent = x.dial; phone.placeholder = x.ph; phone.value = fmt(digits()); validate(); $$('button', menu).forEach(b => b.setAttribute('aria-selected', b.dataset.id === x.id)); }
+C.forEach(x => { const b = document.createElement('button'); b.type = 'button'; b.dataset.id = x.id; b.setAttribute('role', 'option'); b.innerHTML = `${flag(x.id)}${x.name}<span class="code">${x.dial}</span>`; b.onclick = () => { setC(x); menu.classList.remove('open'); cc.setAttribute('aria-expanded', false); phone.focus(); }; menu.appendChild(b); });
+cc.onclick = e => { e.stopPropagation(); const o = !menu.classList.contains('open'); menu.classList.toggle('open', o); cc.setAttribute('aria-expanded', o); };
+document.addEventListener('click', e => { if (!menu.contains(e.target)) { menu.classList.remove('open'); cc.setAttribute('aria-expanded', false); } });
+phone.addEventListener('input', () => { phone.value = fmt(digits()); validate(); });
+$('#form').addEventListener('submit', e => {
+  e.preventDefault();
+  if (M === 'email') {
+    if (!validate2()) { const bad = !fn.value.trim() ? fn : !ln.value.trim() ? ln : em; if (bad === em) { $('#emField').classList.add('err'); hint2.textContent = 'Enter a valid email address'; hint2.classList.add('show'); } bad.focus(); return; }
+    document.activeElement.blur();
+    const l2 = send2.innerHTML; send2.innerHTML = '<span class="spinner"></span><span>Sending link</span>';
+    setTimeout(() => { send2.innerHTML = l2; validate2(); }, 1400);
+    return;
+  }
+  if (!validate()) { field.classList.add('err'); hint.textContent = `Enter all ${c.len} digits`; hint.classList.add('show'); phone.focus(); return; }
+  phone.blur();
+  const l = btn.innerHTML; btn.innerHTML = '<span class="spinner"></span><span>Sending code</span>';
+  setTimeout(() => { btn.innerHTML = l; validate(); }, 1400);
+});
+setC(C[0]);
+
+/* ---------- phone or email: both panes share one slot, so the form never changes height ---------- */
+let M = 'phone';
+const via = $('#via'), fn = $('#fn'), ln = $('#ln'), em = $('#em'), send2 = $('#send2'), hint2 = $('#hint2');
+function mode(m) {
+  if (m === M) return; M = m;
+  $('#pPhone').classList.toggle('on', m === 'phone'); $('#pPhone').inert = m !== 'phone';
+  $('#pEmail').classList.toggle('on', m === 'email'); $('#pEmail').inert = m !== 'email';
+  via.classList.add('out');
+  setTimeout(() => { via.textContent = m; via.classList.remove('out'); }, reduced ? 0 : 260);
+}
+$$('[data-to]').forEach(b => b.onclick = () => mode(b.dataset.to));
+const emailOk = () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim());
+function validate2() { const ok = fn.value.trim() && ln.value.trim() && emailOk(); send2.setAttribute('aria-disabled', !ok); $('#emField').classList.remove('err'); hint2.classList.remove('show'); return ok; }
+[fn, ln, em].forEach(i => i.addEventListener('input', validate2));
+
+/* ---------- keyboard: lands in the reserved space, the form stays put ---------- */
+const keys = $('#keys');
+keys.innerHTML = [['1', ''], ['2', 'ABC'], ['3', 'DEF'], ['4', 'GHI'], ['5', 'JKL'], ['6', 'MNO'], ['7', 'PQRS'], ['8', 'TUV'], ['9', 'WXYZ'], ['', '', 'flat'], ['0', '+'], ['del', '', 'flat']]
+  .map(([d, l, f]) => `<button type="button" class="${f || ''}" data-k="${d}">${d === 'del' ? '<svg class="i" viewBox="0 0 24 24"><path d="M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z"/><path d="m12 9 6 6"/><path d="m18 9-6 6"/></svg>' : d}${l ? `<small>${l}</small>` : ''}</button>`).join('');
+const alpha = $('#alpha'), kb = $('#kb');
+const DEL = '<svg class="i" viewBox="0 0 24 24"><path d="M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z"/><path d="m12 9 6 6"/><path d="m18 9-6 6"/></svg>';
+alpha.innerHTML = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map((r, i) => `<div>${[...r].map(ch => `<button type="button" data-a="${ch}">${ch}</button>`).join('')}${i === 2 ? `<button type="button" class="m" data-a="del">${DEL}</button>` : ''}</div>`).join('')
+  + '<div><button type="button" class="m" data-a="@">@</button><button type="button" class="w" data-a=" ">space</button><button type="button" class="m" data-a=".">.</button></div>';
+kb.addEventListener('pointerdown', e => e.preventDefault());
+let target = null;
+keys.addEventListener('click', e => {
+  const b = e.target.closest('[data-k]'); if (!b || !b.dataset.k) return;
+  b.classList.add('press'); setTimeout(() => b.classList.remove('press'), 90);
+  const k = b.dataset.k, d = digits();
+  phone.value = fmt(k === 'del' ? d.slice(0, -1) : d + k);
+  phone.dispatchEvent(new Event('input'));
+});
+alpha.addEventListener('click', e => {
+  const b = e.target.closest('[data-a]'); if (!b || !target || target === phone) return;
+  b.classList.add('press'); setTimeout(() => b.classList.remove('press'), 90);
+  const k = b.dataset.a, v = target.value;
+  if (k === 'del') target.value = v.slice(0, -1);
+  else if (target !== em) target.value = v + ((!v || v.endsWith(' ')) ? k.toUpperCase() : k);
+  else if (k !== ' ') target.value = v + k;
+  target.dispatchEvent(new Event('input'));
+});
+$('#kbDone').onclick = () => document.activeElement.blur();
+function kbd(on, el) {
+  if (on) { target = el; kb.classList.toggle('abc', el !== phone); $('#kbFor').textContent = el.getAttribute('aria-label'); }
+  if (on === app.classList.contains('kbd')) return;
+  app.classList.toggle('kbd', on);
+  paused = on;
+  if (on) { timers.forEach(clearTimeout); timers = []; }
+  else later(() => go(at + 1), 600);
+}
+const inputs = [phone, fn, ln, em];
+inputs.forEach(i => {
+  i.addEventListener('focus', () => kbd(true, i));
+  i.addEventListener('blur', () => setTimeout(() => { if (!inputs.includes(document.activeElement)) kbd(false); }, 100));
+});
+/* real phones: if a keyboard is taller than the space left for it, lift the screen just enough */
+if (!EMBED && window.visualViewport) {
+  visualViewport.addEventListener('resize', () => {
+    const bottom = $('#form').getBoundingClientRect().bottom + 12;
+    const over = bottom - visualViewport.height;
+    app.style.transform = over > 0 && inputs.includes(document.activeElement) ? `translateY(${-over}px)` : '';
+  });
+}
+})();
+</script>
+</body>
+</html>
